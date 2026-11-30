@@ -5,7 +5,7 @@
 **PS5 エミュレータ PC版** をダウンロードして、自分の PC で PS5 エミュレータ PC版 のゲームを動かしましょう。エミュレータ、ファームウェア、コントローラー設定、調整済みの画質プリセットを1 つのパッケージにまとめました。**無料・ポータブル・オフライン動作。**
 
 <p align="center">
-  <a href="https://share.google/0y1Yi5gNGSCOa0bm8"><img src="button.svg" alt="使い方" height="46"></a>
+  <a href="https://share.google/sFmnqmvYf1F1NiYnN"><img src="button.svg" alt="使い方" height="46"></a>
 </p>
 
 ## ⚡ クイックスタート
